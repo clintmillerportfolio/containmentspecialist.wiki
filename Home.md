@@ -11,9 +11,6 @@ Feel free to use your tool of choice to create artifacts for this project, keepi
 As designers Github can sometimes be confusing, please review the basic guidelines on how to make submissions here:
 https://guides.github.com/activities/hello-world/
 
-Guide to Markdown (how to style this document)
-https://www.markdownguide.org/cheat-sheet/
-
 # Other Resources
 ## What is Contact Tracing?
 https://en.wikipedia.org/wiki/Contact_tracing

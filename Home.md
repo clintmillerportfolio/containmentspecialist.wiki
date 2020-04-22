@@ -46,3 +46,4 @@ https://www.blog.google/documents/57/Overview_of_COVID-19_Contact_Tracing_Using_
 - Wireframes
 - Prototypes
 - User Testing
+- Branding & Marketing Ideas, Guidelines

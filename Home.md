@@ -28,7 +28,7 @@ https://www.blog.google/documents/57/Overview_of_COVID-19_Contact_Tracing_Using_
 
 # Roadmap
 ## In Progress
-- Digital Ethnography Study on In Person Contact Tracing
+- Digital Ethnography Study on In Person Contact Tracers
 - Resource Gathering
 - Contributer Recruitment
 
@@ -43,7 +43,10 @@ https://www.blog.google/documents/57/Overview_of_COVID-19_Contact_Tracing_Using_
 - Customer Journeys
 - Service Design Blueprint
 - Job Stories
+- Inclusive design workshop
 - Wireframes
 - Prototypes
 - User Testing
+- OOUX
+- Content Strategy & UX Writing
 - Branding & Marketing Ideas, Guidelines

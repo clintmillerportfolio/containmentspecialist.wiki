@@ -18,6 +18,10 @@ https://en.wikipedia.org/wiki/Contact_tracing
 ## Digital Contact Tracing
 https://techcrunch.com/2020/04/18/what-is-contract-tracing/
 
+## Singapore's Contact Tracing App
+https://www.tracetogether.gov.sg
+https://bluetrace.io
+
 ## Documentation
 https://www.apple.com/covid19/contacttracing
 

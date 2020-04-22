@@ -20,6 +20,7 @@ https://techcrunch.com/2020/04/18/what-is-contract-tracing/
 
 ## Singapore's Contact Tracing App
 https://www.tracetogether.gov.sg
+
 https://bluetrace.io
 
 ## Documentation

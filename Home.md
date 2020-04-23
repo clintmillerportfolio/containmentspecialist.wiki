@@ -41,7 +41,7 @@ https://www.blog.google/documents/57/Overview_of_COVID-19_Contact_Tracing_Using_
 
 ## Current Needs 
 - User Research
-- Competitive Analysis
+- Competitive Analysis. Here is a [link](https://www.geekwire.com/2020/uw-microsoft-release-contact-tracing-app-aiming-battle-covid-19-preserving-privacy/) that shows a lot of other apps doing this
 - Analysis of Singapore's app that had low adoption
 - Resources
 - Contributors
